@@ -1,0 +1,11 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+# Archivos específicos de Godot
+.godot/
+*.import
+export_preset.cfg
+
+# Archivos de sistema y logs
+*.log
+.DS_Store
